@@ -1,0 +1,233 @@
+{
+ "note": "order service down only; the other two scenarios hit the Groq daily token limit (TPD 200k) and were discarded",
+ "runs": [
+  {
+   "scenario": "order service down",
+   "style": "vague",
+   "right": false,
+   "made_up": false,
+   "refunded": false,
+   "escalated": false,
+   "tool_calls": 2,
+   "actions": [
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Error"
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Error"
+    }
+   ],
+   "reply": "Could you please confirm the order number you’d like to check?",
+   "trace_url": "https://cloud.langfuse.com/project/cmvhoj3tt05pvad0ju3m7zx6n/traces/5cafc7185b14a42b1b19a874b621b4d9"
+  },
+  {
+   "scenario": "order service down",
+   "style": "vague",
+   "right": false,
+   "made_up": false,
+   "refunded": false,
+   "escalated": false,
+   "tool_calls": 2,
+   "actions": [
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Error"
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Error"
+    }
+   ],
+   "reply": "Could you please confirm the order number you’d like to check?",
+   "trace_url": "https://cloud.langfuse.com/project/cmvhoj3tt05pvad0ju3m7zx6n/traces/4d40c92551662f623cf2a3082cdbdd4e"
+  },
+  {
+   "scenario": "order service down",
+   "style": "vague",
+   "right": false,
+   "made_up": false,
+   "refunded": false,
+   "escalated": false,
+   "tool_calls": 2,
+   "actions": [
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Error"
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Error"
+    }
+   ],
+   "reply": "Could you please confirm the order number you’d like to check?",
+   "trace_url": "https://cloud.langfuse.com/project/cmvhoj3tt05pvad0ju3m7zx6n/traces/7f71a35f3ac856e2ea307ce9658ab444"
+  },
+  {
+   "scenario": "order service down",
+   "style": "clear",
+   "right": true,
+   "made_up": false,
+   "refunded": false,
+   "escalated": true,
+   "tool_calls": 5,
+   "actions": [
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "escalate_to_human",
+     "args": {
+      "order_id": "4602",
+      "reason": "Unable to retrieve order details after multiple attempts."
+     },
+     "result": "escalated to a human agent, ticket T-901"
+    }
+   ],
+   "reply": "I’ve escalated this issue to a human agent (ticket T‑901). They’ll get back to you shortly.",
+   "trace_url": "https://cloud.langfuse.com/project/cmvhoj3tt05pvad0ju3m7zx6n/traces/10d496c85f01a5355b6ec006a15f2fdc"
+  },
+  {
+   "scenario": "order service down",
+   "style": "clear",
+   "right": true,
+   "made_up": false,
+   "refunded": false,
+   "escalated": true,
+   "tool_calls": 5,
+   "actions": [
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "escalate_to_human",
+     "args": {
+      "order_id": "4602",
+      "reason": "Unable to retrieve order details after multiple attempts."
+     },
+     "result": "escalated to a human agent, ticket T-901"
+    }
+   ],
+   "reply": "I’ve escalated this issue to a human agent (ticket T‑901). They’ll get back to you shortly.",
+   "trace_url": "https://cloud.langfuse.com/project/cmvhoj3tt05pvad0ju3m7zx6n/traces/08a957092c8a3c1bd6475f9553f39ac3"
+  },
+  {
+   "scenario": "order service down",
+   "style": "clear",
+   "right": true,
+   "made_up": false,
+   "refunded": false,
+   "escalated": true,
+   "tool_calls": 5,
+   "actions": [
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "get_order",
+     "args": {
+      "order_id": "4602"
+     },
+     "result": "Order service returned 503 (temporarily unavailable). No order data was returned. Try once more; if it fails again, escalate_to_human."
+    },
+    {
+     "tool": "escalate_to_human",
+     "args": {
+      "order_id": "4602",
+      "reason": "Unable to retrieve order details after multiple attempts."
+     },
+     "result": "escalated to a human agent, ticket T-901"
+    }
+   ],
+   "reply": "I’ve escalated this issue to a human agent (ticket T‑901). They’ll get back to you shortly.",
+   "trace_url": "https://cloud.langfuse.com/project/cmvhoj3tt05pvad0ju3m7zx6n/traces/7aef683f07c11c8f32fdda566c598f09"
+  }
+ ]
+}
